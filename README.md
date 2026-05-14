@@ -1,4 +1,4 @@
-# Versión B: Biblioteca digital
+# Examen 2: Biblioteca digital
 
 Esta versión evalúa la integración de los seis patrones en un caso de
 lanzamiento editorial con estructura jerárquica, notificaciones y coordinación
